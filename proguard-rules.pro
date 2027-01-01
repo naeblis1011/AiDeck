@@ -1,0 +1,4 @@
+-keepattributes *Annotation*
+-keepclassmembers class kotlinx.serialization.json.** { *; }
+-keep,includedescriptorclasses class com.aideck.mobile.data.**$$serializer { *; }
+-keepclassmembers class com.aideck.mobile.data.** { *** Companion; }
